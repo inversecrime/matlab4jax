@@ -1,0 +1,14 @@
+[build-system]
+requires = ["scikit-build-core>=0.8", "nanobind>=1.8.0", "jax>=0.4.29"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "matlab4jax"
+version = "0.1.6"
+description = "Call MATLAB functions from JAX."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["jax", "numpy"]
+
+[tool.scikit-build]
+cmake.build-type = "Release"
